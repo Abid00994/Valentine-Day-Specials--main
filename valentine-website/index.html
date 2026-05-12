@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Love 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+    <div class="hearts-bg" id="heartsContainer"></div>
+
+    <div class="container">
+        <header>
+            <h1>💕 To My One & Only 💕</h1>
+            <p class="subtitle">A journey through our love story</p>
+        </header>
+
+        <!-- Countdown Timer -->
+        <div class="card">
+            <div class="card-content">
+                <h2>⏰ Our Time Together ⏰</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem;">Every moment with you is precious</p>
+                
+                <div class="countdown-container">
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="days">0</div>
+                        <div class="countdown-label">Days Together</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="hours">0</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="minutes">0</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-number" id="seconds">0</div>
+                        <div class="countdown-label">Seconds</div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px;">
+                    <h3 style="text-align: center; font-family: 'Caveat', cursive; font-size: 2rem; color: var(--terracotta); margin-bottom: 20px;">Upcoming Adventures</h3>
+                    <div class="milestone">
+                        <h3>🌹 First Date </h3>
+                        <p>December 7th - Muffler disi oy din ghurte chaisila but ami pari nai</p>
+                    </div>
+                    <div class="milestone">
+                        <h3>✈️ First hangout </h3>
+                        <p>December 16th - Bargar khiya sick hoiya gesila </p>
+                    </div>
+                    <div class="milestone">
+                        <h3>💍 Forever & Always</h3>
+                        <p>Every day with you is a milestone worth celebrating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo Gallery -->
+        <div class="card">
+            <div class="card-content">
+                <h2>📸 Our Beautiful Moments 📸</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem;">Each photo tells our story</p>
+                
+                <h1>Pic i tolo nah amar sathe aybo koite  </h1>
+                </div>
+
+                <div class="gallery-controls">
+                    <button class="gallery-btn" onclick="previousPhoto()">← Previous</button>
+                    <button class="gallery-btn" onclick="nextPhoto()">Next →</button>
+                    <div class="gallery-dots">
+                        <span class="dot active" onclick="goToPhoto(0)"></span>
+                        <span class="dot" onclick="goToPhoto(1)"></span>
+                        <span class="dot" onclick="goToPhoto(2)"></span>
+                        <span class="dot" onclick="goToPhoto(3)"></span>
+                        <span class="dot" onclick="goToPhoto(4)"></span>
+                    </div>
+                </div>
+
+                <p style="text-align: center; margin-top: 20px; font-size: 0.95rem; color: var(--deep-rose); opacity: 0.8;">
+                    💡 <em>Tip: Replace the photo placeholders with real images by editing the HTML!</em>
+                </p>
+            </div>
+        </div>
+
+        <!-- Music Player -->
+        <div class="card">
+            <div class="card-content">
+                <h2>🎵 Our Soundtrack 🎵</h2>
+                <div class="music-player">
+                    <div class="playlist">
+                        <h1>Sara din sed song sunos khali </h1>
+                        </div>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 20px; font-size: 0.95rem; color: var(--deep-rose); opacity: 0.8;">
+                    💡 <em>Customize with your actual songs! You can even embed real audio later.</em>
+                </p>
+            </div>
+        </div>
+
+        <!-- Animated Timeline -->
+        <div class="card">
+            <div class="card-content">
+                <h2>📖 Our Love Story Timeline 📖</h2>
+                <p style="text-align: center; margin-bottom: 40px; font-size: 1.2rem;">The journey that brought us here</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">✨</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">November 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">The First Spark</h3>
+                            <p> Tumi salam disila msg diya </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">💕</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">December 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">First Date dekha</h3>
+                            <p>Tumake 1ta muffler disilam but ghurte pari nai </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">❤️</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">December 2025</div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">First Date but amader nah </h3>
+                            <p>Ghure to gesi sami er oishir kotha boila but amar to main goal silo tumake dekha . shari pore aysila </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">🌹</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date"> April 14, 2026 </div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">Bola Jai First Real Date</h3>
+                            <p>Amader ek sathe thaka shob theke beshi taime silo ey din e shokal 11ta thehe sunda 7ta porjonto . </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-emoji">💖</div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Every single day </div>
+                            <h3 style="color: var(--terracotta); margin-bottom: 10px;">Today & Forever</h3>
+                            <p>Still falling more in love with you every single day. Here's to our forever, my love.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Treasure Hunt -->
+        <div class="card">
+            <div class="card-content">
+                <h2>🔐 Secret Treasure Hunt 🔐</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem;">Click each treasure to unlock hidden messages just for you!</p>
+                
+                <div class="treasure-grid">
+                    <div class="treasure-box" onclick="unlockTreasure(0)">
+                        <div class="treasure-icon">🎁</div>
+                        <div class="treasure-label">Mystery 1</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(1)">
+                        <div class="treasure-icon">💎</div>
+                        <div class="treasure-label">Mystery 2</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(2)">
+                        <div class="treasure-icon">🌟</div>
+                        <div class="treasure-label">Mystery 3</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(3)">
+                        <div class="treasure-icon">🔮</div>
+                        <div class="treasure-label">Mystery 4</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(4)">
+                        <div class="treasure-icon">🏆</div>
+                        <div class="treasure-label">Mystery 5</div>
+                    </div>
+                    <div class="treasure-box" onclick="unlockTreasure(5)">
+                        <div class="treasure-icon">👑</div>
+                        <div class="treasure-label">Mystery 6</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="card">
+            <div class="card-content">
+                <h2>❤️ How Well Do You Know Me? ❤️</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.1rem;">Let's see how much attention you've been paying! 😊</p>
+                
+                <div class="quiz-question">
+                    <h3>1. What's my favorite way to spend Time?</h3>
+                    <div class="quiz-options" data-correct="0">
+                        <div class="quiz-option" data-answer="0">Talking to you</div>
+                        <div class="quiz-option" data-answer="1">Playing games</div>
+                        <div class="quiz-option" data-answer="2">Trying out a new restaurant</div>
+                        <div class="quiz-option" data-answer="3">Cuddling on the couch watching movies</div>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h3>2. What's the thing I love most about us?</h3>
+                    <div class="quiz-options" data-correct="0">
+                        <div class="quiz-option" data-answer="0">Romantic time spent together</div>
+                        <div class="quiz-option" data-answer="1">Our deep conversations</div>
+                        <div class="quiz-option" data-answer="2">The adventures we go on</div>
+                        <div class="quiz-option" data-answer="3">How we support each other</div>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <h3>3. What's my comfort food when I'm feeling down?</h3>
+                    <div class="quiz-options" data-correct="0">
+                        <div class="quiz-option" data-answer="0">You</div>
+                        <div class="quiz-option" data-answer="1">Homemade soup</div>
+                        <div class="quiz-option" data-answer="2">ice cream</div>
+                        <div class="quiz-option" data-answer="3">Pasta with lots of cheese</div>
+                    </div>
+                </div>
+
+                <button onclick="checkQuiz()">Check My Answers!</button>
+
+                <div class="quiz-result" id="quizResult">
+                    <h3 style="font-family: 'Caveat', cursive; font-size: 2rem; color: var(--terracotta); margin-bottom: 15px;">Your Score:</h3>
+                    <div class="score-display" id="scoreDisplay"></div>
+                    <p id="resultMessage"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Coupons -->
+        <div class="card">
+            <div class="card-content">
+                <h2>💝 Love Coupons 💝</h2>
+                <p style="text-align: center; margin-bottom: 30px; font-size: 1.1rem;">Click to reveal your special surprises!</p>
+                <div class="coupons-grid">
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Treat</strong>
+                            You can have ice-cream when ever you want! 🍦
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Support</strong>
+                            I am with you when ever your want me ! 🥰
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>Cooking</strong>
+                            I can eat you when ever you want ! 🌚
+                        </div>
+                    </div>
+                    <div class="coupon" onclick="scratchCoupon(this)">
+                        <div class="coupon-overlay">✨ SCRATCH ME! ✨</div>
+                        <div class="coupon-content">
+                            <strong>US</strong>
+                            I'll work heard to make our future better! 💗᪲᪲᪲
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Letter -->
+        <div class="card">
+            <div class="card-content">
+                <h2>💌 Final Words From My Heart 💌</h2>
+                <div class="love-letter">
+                    <p>My Dearest Love,</p>
+                    <p>Creating this website has been a journey through all our beautiful memories reminds me why I fell so deeply in love with you.</p>
+                    <p>You make every single day brighter. Your laugh is my favorite sound. Your smile lights up my entire world. Your presence is my safe haven.</p>
+                    <p>Thank you for being my partner in crime, my best friend, my biggest supporter, and the love of my life. I can't wait to create a million more memories with you.</p>
+                    <p> My forever person. I love you more than all the words on this page could ever express. 💕</p>
+                    <div class="signature">Forever & Always Yours,<br/>[ABID] ✨</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for treasure messages -->
+    <div class="modal" id="treasureModal">
+        <div class="modal-content">
+            <div class="modal-emoji" id="modalEmoji"></div>
+            <div class="modal-message" id="modalMessage"></div>
+            <button class="modal-close" onclick="closeModal()">Close ❤️</button>
+        </div>
+    </div>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
